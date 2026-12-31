@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080B18">
+    <title>Nexora AI - Intelligent Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <aside class="sidebar">
+            <h2 class="logo">NEXORA AI</h2>
+
+            <button class="new-chat" id="newChat">
+                + New Chat
+            </button>
+
+            <nav>
+                <button class="nav-btn">Home</button>
+                <button class="nav-btn">Chat History</button>
+                <button class="nav-btn">AI Tools</button>
+                <button class="nav-btn">Settings</button>
+            </nav>
+
+            <div class="sidebar-footer">
+                Your Intelligent AI Assistant
+            </div>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <h3>AI Assistant</h3>
+                <span class="status">● Online</span>
+            </header>
+
+            <section class="welcome" id="welcome">
+                <div class="ai-icon">N</div>
+                <h1>Welcome to Nexora AI</h1>
+                <p>Your intelligent assistant is ready.</p>
+            </section>
+
+            <section class="chat-messages" id="chatMessages"></section>
+
+            <form class="chat-input" id="chatForm">
+                <input
+                    type="text"
+                    id="userInput"
+                    placeholder="Ask Nexora anything..."
+                    autocomplete="off"
+                    required
+                >
+                <button type="submit">Send</button>
+            </form>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
